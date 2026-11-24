@@ -1,75 +1,45 @@
-# React + TypeScript + Vite
+# Machine Learning Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive and research-oriented learning platform for understanding Machine Learning algorithms, their mathematical foundations, implementations, and experiments.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Machine Learning Lab is designed as a hands-on educational environment that connects theoretical concepts with practical implementations.
 
-## React Compiler
+The project aims to explore machine learning algorithms from their mathematical foundations to real-world applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Main Goals
 
-## Expanding the ESLint configuration
+- Understand the mathematical foundations of machine learning algorithms.
+- Implement core algorithms from scratch using Python and NumPy.
+- Explore algorithm behavior through interactive visualizations.
+- Compare different algorithms and their performance.
+- Connect theoretical knowledge with practical experiments.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Current Modules
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Decision Trees
+- Mathematical foundations
+- Impurity measures (Gini Index and Entropy)
+- Information Gain
+- ID3 Algorithm
+- Interactive impurity calculator
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- React
+- TypeScript
+- Vite
+- Python
+- NumPy
 
-```
+## Project Structure
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+The project is organized into independent modules, with each module focusing on a specific machine learning concept or algorithm.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+More algorithms and experimental modules will be added progressively.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Development Status
 
-```
+Currently under active development.
+
